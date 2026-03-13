@@ -1,0 +1,46 @@
+body{
+  margin: auto;
+}
+
+
+  .team-members {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    padding: 20px;
+    /* margin-top: 250px; */
+    /* margin-top: -300PX; */
+    margin-bottom: -50px;
+  }
+  
+  .team-member {
+    flex-basis: 300px;
+    padding: 20px;
+    text-align: center;
+    
+  }
+  
+   .team-member img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    margin-top: 150px;
+    border: #747474 3px solid;
+  }
+   
+  .team-member h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .team-member p {
+    font-size: 16px;
+    color: #777;
+  }
+
+  
+  #geral{
+    background-color: #fff;
+  }
